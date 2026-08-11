@@ -13,6 +13,10 @@ The snapshot presents one RTL design flow with two stages:
 
 The documented flow includes Verilog RTL, testbenches, behavioral simulation, waveform analysis, RTL elaboration, synthesis, and FPGA implementation in Xilinx Vivado.
 
+## Scope
+
+This repository presents selected results from academic VLSI coursework, completed with a project partner. Content has been organized and lightly edited for presentation, and assignment instructions and personal identifiers have been omitted.
+
 ## Source files
 
 - `rtl/traffic_light/Traffic_Light.v` - original project design with identifying comments removed.
@@ -31,7 +35,3 @@ The documented flow includes Verilog RTL, testbenches, behavioral simulation, wa
 - Testbench development
 - Behavioral simulation and waveform analysis
 - Synthesis and FPGA implementation
-
-## Academic integrity note
-
-This work was completed collaboratively as part of academic coursework. The project document contains selected, sanitized design evidence and does not include assignment instructions, student identifiers, or restricted course materials.
